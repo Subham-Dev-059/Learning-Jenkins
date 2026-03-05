@@ -11,7 +11,7 @@ public class HomeController {
     private static final Logger log = LoggerFactory.getLogger(HomeController.class);
 
     @GetMapping("/")
-    public  getResponse(){
+    public String getResponse(){
         log.info("Testing");
         return "Hey ! I am here.....!! Since Morning";
     }
