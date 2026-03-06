@@ -12,7 +12,6 @@ public class HomeController {
 
     @GetMapping("/")
     public String getResponse(){
-        log.info("Testing");
         return "Hey ! I am here.....!! Since Morning";
     }
 }
