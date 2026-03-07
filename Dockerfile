@@ -1,5 +1,5 @@
-FROM openjdk:8
-LABEL authors="Subham"
+FROM eclipse-temurin:21-jdk
+WORKDIR /app
+COPY target/Learning-Jenkins-0.0.1-SNAPSHOT.jar Learning-Jenkins-0.0.1-SNAPSHOT.jar
 EXPOSE 9090
-ADD target/Learning-Jenkins-0.0.1-SNAPSHOT.jar Learning-Jenkins-0.0.1-SNAPSHOT.jar
-ENTRYPOINT ["java", "-jar", "/Learning-Jenkins-0.0.1-SNAPSHOT.jar"]
+ENTRYPOINT ["java", "-jar", "/app/Learning-Jenkins-0.0.1-SNAPSHOT.jar"]
